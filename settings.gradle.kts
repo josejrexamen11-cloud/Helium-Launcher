@@ -24,7 +24,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MartianLauncher"
+rootProject.name = "HeliumLauncher"
 include(":MartianLauncher")
 include(":LWJGL")
 include(":LayerController")
