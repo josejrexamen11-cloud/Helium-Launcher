@@ -46,7 +46,7 @@ jobs:
         with:
           add-job-summary: "on-failure"
 
-      - name: Build APK for ${{ matrix.arch }}
+      - name: Build Helium Launcher APK for ${{ matrix.arch }}
         run: |
           chmod +x gradlew
           ./gradlew MartianLauncher:assemble${{ inputs.variant }} -Darch=${{ matrix.arch }}
