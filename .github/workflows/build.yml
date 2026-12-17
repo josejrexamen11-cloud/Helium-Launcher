@@ -1,7 +1,18 @@
 name: Build APK
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
+    inputs:
+      variant:
+        description: APK build type
+        required: true
+        type: choice
+        options:
+          - Debug
+          - Release
+        default: Debug
   workflow_call:
     inputs:
       variant:
@@ -28,6 +39,7 @@ jobs:
       KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
       STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
       CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+      BUILD_VARIANT: ${{ inputs.variant || 'Debug' }}
 
     steps:
       - name: Checkout
@@ -49,28 +61,28 @@ jobs:
       - name: Build Helium Launcher APK for ${{ matrix.arch }}
         run: |
           chmod +x gradlew
-          ./gradlew MartianLauncher:assemble${{ inputs.variant }} -Darch=${{ matrix.arch }}
+          ./gradlew MartianLauncher:assemble${BUILD_VARIANT} -Darch=${{ matrix.arch }}
 
       - name: Upload Release APK for ${{ matrix.arch }}
-        if: inputs.variant == 'Release'
+        if: env.BUILD_VARIANT == 'Release'
         continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
-          name: release apk (${{ matrix.arch }})
+          name: release-apk-${{ matrix.arch }}
           path: MartianLauncher/build/outputs/apk/release/*.apk
 
       - name: Upload Release Mapping for ${{ matrix.arch }}
-        if: inputs.variant == 'Release'
+        if: env.BUILD_VARIANT == 'Release'
         continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
-          name: mapping (${{ matrix.arch }})
+          name: mapping-${{ matrix.arch }}
           path: MartianLauncher/build/outputs/mapping/release/mapping.txt
 
       - name: Upload Debug APK for ${{ matrix.arch }}
-        if: inputs.variant == 'Debug'
+        if: env.BUILD_VARIANT == 'Debug'
         continue-on-error: true
         uses: actions/upload-artifact@v7
         with:
-          name: debug apk (${{ matrix.arch }})
+          name: debug-apk-${{ matrix.arch }}
           path: MartianLauncher/build/outputs/apk/debug/*.apk
