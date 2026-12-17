@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src=".github/assets/logo.png" width="128" alt="Martian Launcher logo" />
+<img src=".github/assets/logo.png" width="128" alt="Helium Launcher logo" />
 
-# Martian Launcher
+# Helium Launcher
 
 **A modern Minecraft: Java Edition launcher for Android**
 
-[![Downloads](https://img.shields.io/github/downloads/foxstudio-201/martianlauncher-adr/total?style=for-the-badge&logo=android&logoColor=white&color=F97316)](https://github.com/foxstudio-201/martianlauncher-adr/releases)
-[![Stars](https://img.shields.io/github/stars/foxstudio-201/martianlauncher-adr?style=for-the-badge&logo=github&logoColor=white&color=1E88E5)](https://github.com/foxstudio-201/martianlauncher-adr/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/josejrexamen11-cloud/Helium-Launcher/total?style=for-the-badge&logo=android&logoColor=white&color=F97316)](https://github.com/josejrexamen11-cloud/Helium-Launcher/releases)
+[![Stars](https://img.shields.io/github/stars/josejrexamen11-cloud/Helium-Launcher?style=for-the-badge&logo=github&logoColor=white&color=1E88E5)](https://github.com/josejrexamen11-cloud/Helium-Launcher/stargazers)
 [![License](https://img.shields.io/badge/License-GPL--3.0-8E24AA?style=for-the-badge)](LICENSE)
 [![Website](https://img.shields.io/badge/Website-voxelx.io.vn-00897B?style=for-the-badge)](https://voxelx.io.vn)
 
@@ -16,12 +16,12 @@
 > [!IMPORTANT]
 > This project is a **fork of** [ZalithLauncher2](https://github.com/ZalithLauncher/ZalithLauncher2). It is **not affiliated** with the official project.
 
-**Martian Launcher** is a newly designed launcher for **Android devices**, tailored for [Minecraft: Java Edition](https://www.minecraft.net/). It uses [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher/tree/v3_openjdk/app_pojavlauncher/src/main/jni) as its core launching engine and [Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2) as its base source code, with a modern UI built on **Jetpack Compose** and **Material Design 3**.
+**Helium Launcher** is a newly designed launcher for **Android devices**, tailored for [Minecraft: Java Edition](https://www.minecraft.net/). It uses [PojavLauncher](https://github.com/PojavLauncherTeam/PojavLauncher/tree/v3_openjdk/app_pojavlauncher/src/main/jni) as its core launching engine and [Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2) as its base source code, with a modern UI built on **Jetpack Compose** and **Material Design 3**.
 
-We are currently building our official website: **[voxelx.io.vn](https://voxelx.io.vn)**
+The official source code and project updates are hosted at **[GitHub](https://github.com/josejrexamen11-cloud/Helium-Launcher)**.
 
 > [!WARNING]
-> A third-party website using the name "Martian Launcher" has appeared, pretending to be official. **It was not created by us** — it exploits the name to display ads for profit. We **do not participate in, endorse, or trust** such content. Please stay vigilant and **protect your personal privacy**!
+> A third-party website using the name "Helium Launcher" has appeared, pretending to be official. **It was not created by us** — it exploits the name to display ads for profit. We **do not participate in, endorse, or trust** such content. Please stay vigilant and **protect your personal privacy**!
 
 [Discord Server Shutdown Announcement](/.github/notice/DiscordStatus.md)
 
@@ -36,9 +36,9 @@ We are currently building our official website: **[voxelx.io.vn](https://voxelx.
 
 ## <img src=".github/assets/icon-language.svg" width="22" align="top" /> Language and Translation Support
 
-We use the Weblate platform to translate Martian Launcher. You're welcome to join our [Weblate project](https://hosted.weblate.org/projects/martianlauncher2) and contribute to the translations!
+We use the Weblate platform to translate Helium Launcher. You're welcome to join our [Weblate project](https://hosted.weblate.org/projects/martianlauncher2) and contribute to the translations!
 
-Thank you to every language contributor for helping make Martian Launcher more multilingual and global!
+Thank you to every language contributor for helping make Helium Launcher more multilingual and global!
 
 ## <img src=".github/assets/icon-build.svg" width="22" align="top" /> Build Instructions (For Developers)
 
@@ -56,7 +56,7 @@ Thank you to every language contributor for helping make Martian Launcher more m
 ### Build Steps
 
 ```bash
-git clone git@github.com:foxstudio-201/martianlauncher-adr.git
+git clone https://github.com/josejrexamen11-cloud/Helium-Launcher.git
 # Open the project in Android Studio and build
 ```
 
@@ -66,12 +66,12 @@ This project is licensed under the **[GPL-3.0 license](LICENSE)**.
 
 ### Additional Terms (Pursuant to Section 7 of the GPLv3 License)
 
-1. When distributing a modified version of this program, you must reasonably modify the program's name or version number to distinguish it from the original version. (According to [GPLv3, 7(c)](https://github.com/foxstudio-201/martianlauncher-adr/blob/969827b/LICENSE#L372-L374))
-    - Modified versions **must not include the original program name "MartianLauncher" or its abbreviation "MT" in their name, nor use any name that is similar enough to cause confusion with the official name**.
+1. When distributing a modified version of this program, you must reasonably modify the program's name or version number to distinguish it from the original version. (According to [GPLv3, 7(c)](https://github.com/josejrexamen11-cloud/Helium-Launcher/blob/969827b/LICENSE#L372-L374))
+    - Modified versions **must not include the original program name "HeliumLauncher" or its abbreviation "MT" in their name, nor use any name that is similar enough to cause confusion with the official name**.
     - All modified versions **must clearly indicate that they are “Unofficial Modified Versions” on the program’s startup screen or main interface**.
-    - The application name of the program can be modified in [gradle.properties](./MartianLauncher/gradle.properties).
+    - The application name of the program can be modified in [gradle.properties](./HeliumLauncher/gradle.properties).
 
-2. You must not remove the copyright notices displayed by the program. (According to [GPLv3, 7(b)](https://github.com/foxstudio-201/martianlauncher-adr/blob/969827b/LICENSE#L368-L370))
+2. You must not remove the copyright notices displayed by the program. (According to [GPLv3, 7(b)](https://github.com/josejrexamen11-cloud/Helium-Launcher/blob/969827b/LICENSE#L368-L370))
 
 ## <img src=".github/assets/icon-libraries.svg" width="22" align="top" /> Open Source Libraries and Licenses
 
